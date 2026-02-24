@@ -63,6 +63,7 @@ jobs:
       - name: Run RAGAS evaluation
         run: python evaluation/evaluate.py
         env:
+          PYTHONPATH: .
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           QDRANT_URL: http://localhost:6333
           QDRANT_COLLECTION: procurement
